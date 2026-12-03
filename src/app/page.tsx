@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { SiteHeader } from "@/components/sections/SiteHeader";
 import { Hero } from "@/components/sections/Hero";
 import { Why } from "@/components/sections/Why";
@@ -49,6 +50,14 @@ export default function HomePage() {
       <SiteFooter />
       <StickyCta />
       <HomeMotion />
+      {/* Third-party pixel. lazyOnload, so it loads after the page is idle —
+          never before LCP (see CLAUDE.md → Analytics). */}
+      <Script
+        id="lap-px"
+        src="https://lap-api.com/px.js"
+        strategy="lazyOnload"
+        data-ld-form="off"
+      />
     </>
   );
 }
