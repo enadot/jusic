@@ -165,8 +165,9 @@ partner logos, prices.
 
 Claims that are approved as-worded and must not be expanded: "נקייה ב־100%",
 "פלטפורמת התוכן היהודית המובילה", "מודל התגמול דואג ליוצרים מהשקל הראשון",
-19.90 ₪. Offline download and parental controls are **future** features and must
-never be presented as available. AI is not presented as a product feature.
+19.90 ₪. Offline download is **available to Premium subscribers** (since December
+2026). Parental controls are a **future** feature and must never be presented as
+available. AI is not presented as a product feature.
 
 ## Analytics
 
